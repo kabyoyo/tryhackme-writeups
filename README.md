@@ -23,7 +23,7 @@ Rather than simple step-by-step flag walkthroughs, each write-up documents **ini
 - `linux-security/` — System enumeration, log analysis, and privilege escalation paths
 - `web-security/` — HTTP manipulation, vulnerability identification, and remediation (`Burp Suite`)
 - `soc-fundamentals/` — Endpoint logs, threat hunting workflows, and incident triage
--->
+
 ---
 
 ## 📝 Write-Up Format
@@ -32,3 +32,4 @@ Every report follows a consistent structure:
 2. **Initial Recon & Hypothesis**
 3. **Investigation Steps & Key Findings**
 4. **Defensive / SOC Takeaway**
+-->
